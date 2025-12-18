@@ -1,7 +1,7 @@
 <html>
 <body>
 <h2>Hello World!</h2>
-<p> Hi please donot judge</p>
+<p> Hi please don't judge</p>
 <br>
 <br>
 <p> this is through Jenkins </p>
